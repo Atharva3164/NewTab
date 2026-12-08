@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "New Tab",
+  "version": "1.0.0",
+  "description": "A fast, customizable new tab page with a Rust/WASM core.",
+  "chrome_url_overrides": { "newtab": "newtab.html" },
+  "permissions": ["storage", "bookmarks", "favicon", "unlimitedStorage"],
+  "content_security_policy": { "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'" }
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Tab</title>
+<link rel="stylesheet" href="newtab.css">
+</head>
+<body>
+<div id="bg"></div><div id="dim"></div>
+
+<section id="clock" aria-live="off"><div id="time"></div><div id="date"></div></section>
+
+<div id="apps">
+  <button id="appsBtn" class="glass icon" aria-label="Google apps" aria-expanded="false"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></button>
+  <div id="appsMenu" class="glass pop" hidden></div>
+</div>
+
+<main id="searchWrap">
+  <form id="searchForm" class="glass" autocomplete="off">
+    <button type="button" id="engBtn" aria-label="Choose search engine" aria-expanded="false"><span id="engBadge"></span></button>
+    <div id="phWrap"><span id="ph"></span></div>
+    <input id="q" type="text" spellcheck="false" aria-label="Search" autofocus>
+    <kbd id="tabHint">Tab</kbd>
+  </form>
+  <div id="engMenu" class="glass pop" hidden></div>
+</main>
+
+<section id="bookmarks">
+  <input id="bq" class="glass" type="search" placeholder="Search bookmarks" aria-label="Search bookmarks" spellcheck="false">
+  <div id="strip"><div id="rail"></div></div>
+  <div id="track"><div id="thumb"></div></div>
+  <p id="empty" hidden>No bookmarks found. Import a bookmarks file in Settings.</p>
+</section>
+
+<button id="setBtn" class="glass" aria-label="Settings" aria-expanded="false">
+  <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12.220 2h-.440a2 2 0 0 0-2 2v.180a2 2 0 0 1-1 1.730l-.430.250a2 2 0 0 1-2 0l-.150-.080a2 2 0 0 0-2.730.730l-.220.380a2 2 0 0 0 .730 2.730l.150.100a2 2 0 0 1 1 1.720v.510a2 2 0 0 1-1 1.740l-.150.090a2 2 0 0 0-.730 2.730l.220.380a2 2 0 0 0 2.730.730l.150-.080a2 2 0 0 1 2 0l.430.250a2 2 0 0 1 1 1.730V20a2 2 0 0 0 2 2h.440a2 2 0 0 0 2-2v-.180a2 2 0 0 1 1-1.730l.430-.250a2 2 0 0 1 2 0l.150.080a2 2 0 0 0 2.730-.730l.220-.390a2 2 0 0 0-.730-2.730l-.150-.080a2 2 0 0 1-1-1.740v-.500a2 2 0 0 1 1-1.740l.150-.090a2 2 0 0 0 .730-2.730l-.220-.380a2 2 0 0 0-2.730-.730l-.150.080a2 2 0 0 1-2 0l-.430-.250a2 2 0 0 1-1-1.730V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+</button>
+<aside id="panel" class="glass" aria-label="Settings" inert></aside>
+<input type="file" id="fileWall" accept="image/*" hidden>
+<input type="file" id="fileBm" accept=".html,.htm,text/html" hidden>
+<script src="newtab.js"></script>
+</body>
+</html>
