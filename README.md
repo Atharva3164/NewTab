@@ -1,4 +1,5 @@
 # Aurora New Tab
+![Alt text description](/NewTab.png)
 
 Install: chrome://extensions → turn on Developer mode → Load unpacked → pick the `aurora-newtab` folder.
 
